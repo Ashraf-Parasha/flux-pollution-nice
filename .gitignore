@@ -1,0 +1,8 @@
+donnees/openaq/
+__pycache__/
+*.log
+rapport/*.aux
+rapport/*.log
+rapport/*.out
+video/media*/
+video/musique.wav
