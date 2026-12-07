@@ -7,7 +7,7 @@ Séries temporelles · EDP d'advection-diffusion · problème inverse · optimis
 
 <sub>Les trous de la courbe sont des interruptions de la station de mesure, laissées telles quelles.</sub>
 
-📄 [Rapport PDF (15 pages)](rapport/rapport.pdf) · 🎬 Vidéo de vulgarisation : [français (3 min 28)](video/flux_nice_video_fr.mp4) · [English (3 min 14)](video/flux_nice_video_en.mp4) · 🇬🇧 [Version anglaise de ce projet](https://github.com/Ashraf-Parasha/nice-traffic-pollution)
+📄 [Rapport PDF (15 pages)](rapport/rapport.pdf) · 🎬 Vidéo de vulgarisation : [français (3 min 28)](video/flux_nice_video_fr.mp4) · [anglais (3 min 14)](video/flux_nice_video_en.mp4) · 🇬🇧 [Version anglaise de ce projet](https://github.com/Ashraf-Parasha/nice-traffic-pollution)
 
 ## Problématique
 
@@ -104,4 +104,4 @@ python musique.py <durée en s>   # nappe sonore synthétisée en NumPy, libre d
 
 ---
 
-Bilal Ashraf · Master Ingénierie Mathématique, Université Côte d'Azur
+Bilal Ashraf · Master en Ingénierie Mathématique, Université Côte d'Azur
