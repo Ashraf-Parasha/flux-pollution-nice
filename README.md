@@ -1,5 +1,9 @@
 # Flux de transport, logistique et pollution de l'air à Nice
 
+> **Projet dans le prolongement de mon stage** à l'Institut Méditerranéen du Risque, de l'Environnement et du
+> Développement Durable (IMREDD), à Nice, de mai à août 2025. Les données, les calculs et les résultats
+> présentés ici ont été produits après le stage, sur données ouvertes.
+
 **Comment optimiser les flux de transport et de logistique à Nice tout en réduisant la pollution de l'air ?**
 Séries temporelles · EDP d'advection-diffusion · problème inverse · optimisation linéaire · Python, statsmodels, SciPy, Manim
 
@@ -11,7 +15,7 @@ Séries temporelles · EDP d'advection-diffusion · problème inverse · optimis
 
 ## Problématique
 
-Problématique d'un stage effectué à Nice, reprise ici sur données ouvertes. Le trafic de l'A8 augmente,
+Problématique de mon stage à l'IMREDD (Nice, mai à août 2025), reprise ici sur données ouvertes. Le trafic de l'A8 augmente,
 les livraisons en ville aussi, et la Promenade des Anglais longe la mer avec une brise qui change de sens
 dans la journée. **Peut-on mesurer la part du trafic dans la pollution, prévoir son évolution, et réduire
 l'exposition des riverains sans retirer de véhicules ?**
