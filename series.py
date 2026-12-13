@@ -9,7 +9,6 @@ Sorties : results.json (clé « series »), tables/, rapport/donnees/*.dat.
 """
 import json
 import os
-import warnings
 
 import holidays
 import numpy as np
@@ -18,7 +17,7 @@ import statsmodels.api as sm
 from statsmodels.tsa.seasonal import MSTL
 from statsmodels.tsa.statespace.sarimax import SARIMAX
 
-warnings.filterwarnings("ignore")
+
 D, R = "donnees", "rapport/donnees"
 os.makedirs(R, exist_ok=True)
 os.makedirs("tables", exist_ok=True)
@@ -160,7 +159,9 @@ for a, z in CONF:
     jours_conf[a:z] = 1.0
 ex["conf"] = jours_conf.resample("MS").mean().reindex(M.index)
 mod = SARIMAX(np.log(M), exog=ex, order=(1, 0, 0), seasonal_order=(1, 0, 0, 12), trend="c",
-              missing="drop").fit(disp=False)
+              missing="drop").fit(disp=False, maxiter=750)
+if not mod.mle_retvals["converged"]:
+    raise RuntimeError("SARIMAX did not converge")
 futur = pd.date_range("2026-11-01", "2030-12-01", freq="MS")
 exf = pd.DataFrame({"t": (futur.year - 2023) + (futur.month - 1) / 12, "conf": 0.0}, index=futur)
 pr = mod.get_forecast(len(futur), exog=exf)
@@ -183,7 +184,9 @@ res["prevision"] = {
 # validation hors échantillon : apprentissage jusqu'à fin 2024, test 2025-2026
 app = M[:"2024-12"]
 m2 = SARIMAX(np.log(app), exog=ex.loc[app.index], order=(1, 0, 0), seasonal_order=(1, 0, 0, 12), trend="c",
-             missing="drop").fit(disp=False)
+             missing="drop").fit(disp=False, maxiter=750)
+if not m2.mle_retvals["converged"]:
+    raise RuntimeError("SARIMAX did not converge")
 test = M["2025-01":].dropna()
 p2 = m2.get_forecast(len(pd.date_range("2025-01-01", M.index[-1], freq="MS")),
                      exog=ex.loc["2025-01":]).predicted_mean
@@ -192,6 +195,15 @@ err = np.exp(p2.reindex(test.index)) - test
 naif = M.shift(12).reindex(test.index) - test  # « comme l'an dernier »
 res["prevision"]["validation"] = {"mois_test": int(len(test)), "mae_sarimax": float(err.abs().mean()),
                                   "mae_naif_12": float(naif.abs().mean()), "biais": float(err.mean())}
+# Compare each predictor on exactly the same observed months.
+available = err.notna() & naif.notna()
+res["prevision"]["validation"].update({
+    "shared_months": int(available.sum()),
+    "mae_sarimax_shared": float(err[available].abs().mean()),
+    "mae_seasonal_shared": float(naif[available].abs().mean()),
+    "iterations_final": int(mod.mle_retvals["iterations"]),
+    "iterations_training": int(m2.mle_retvals["iterations"]),
+})
 
 # jours au-dessus du seuil journalier OMS (25 µg/m3) par an
 dep = (J.no2_P > 25).groupby(J.index.year).sum() / J.no2_P.notna().groupby(J.index.year).sum()

@@ -25,17 +25,9 @@
              {Dans le prolongement d'un stage à l'IMREDD, Nice, mai à août 2025}
 
 \begin{cle}
-\textbf{En bref.} À la station AtmoSud de la Promenade des Anglais, le dioxyde d'azote (NO$_2$), polluant
-du trafic par excellence, est passé de $37{,}1$ à $18{,}3$~µg/m$^3$ en moyenne annuelle entre 2019 et 2026.
-À météo égale, il baisse de \textbf{10\,\% par an}, alors que le trafic de l'A8 au droit de Nice continue
-d'augmenter ($+1{,}9$\,\% entre 2023 et 2024). Le premier confinement de 2020 sert d'expérience naturelle :
-le NO$_2$ y chute de \textbf{57\,\%}, les particules fines ne baissent pas, l'ozone monte de 16\,\%. Le trafic
-explique donc au moins 57\,\% du NO$_2$ mesuré. Le modèle SARIMAX prévoit \textbf{$11{,}9$~µg/m$^3$ en 2030}
-(intervalle à 95\,\% : $9{,}1$ à $15{,}3$), sous la future limite européenne de 20~µg/m$^3$ mais encore
-au-dessus du repère de l'OMS (10~µg/m$^3$). Une équation d'advection-diffusion calée sur les mesures montre que
-l'\emph{heure} des émissions compte autant que leur volume : en déplaçant les livraisons vers les heures où
-l'air se renouvelle le mieux, un programme linéaire réduit de \textbf{37\,\%} l'exposition des riverains de la
-Promenade et de \textbf{12\,\%} celle des riverains d'une rue intérieure, sans véhicule de moins sur la route.
+\textbf{En bref.} Cette étude sur données ouvertes prolonge en 2026 mon stage à l'IMREDD de mai à août 2025. Elle utilise les mesures du 2 janvier 2019 au 22 novembre 2026. Sur la Promenade des Anglais, la moyenne de NO$_2$ passe de 37,1~µg/m$^3$ en 2019 à 18,3~µg/m$^3$ sur la partie disponible de 2026. Après correction météo, le modèle estime une baisse annuelle d'environ 10\,\%. Lors du premier confinement, le NO$_2$ diminue de 57\,\%. Plusieurs activités changent simultanément, ce qui empêche d'attribuer toute cette variation au trafic.
+
+À volume constant, la répartition optimale des livraisons entre 5~h et 22~h diminue de \textbf{36,7\,\%} l'exposition simulée aux émissions locales côté habitations. Le NO$_2$ moyen simulé au capteur routier augmente de \textbf{8,1\,\%}. L'hypothèse centrale attribue 30\,\% des émissions routières locales de NO$_x$ aux livraisons.
 \end{cle}
 
 %=============================================================
@@ -284,7 +276,7 @@ $T_{\max} - T_{\min}$ de la station (un ciel clair et calme donne une forte ampl
 ajoute deux indicatrices $C^{(1)}_d$ (17 mars -- 10 mai 2020) et $C^{(2)}_d$ (30 octobre -- 14 décembre 2020). L'effet
 du premier confinement vaut $e^{\hat c_1} - 1$.
 
-Si le trafic représente une part $s$ du NO$_2$ et que le confinement l'a réduit d'une fraction $f \le 1$, la baisse
+À autres sources inchangées, si le trafic représente une part $s$ du NO$_2$ et que le confinement l'a réduit d'une fraction $f \le 1$, la baisse
 observée vaut $\Delta = s f$. Comme $f \le 1$, on obtient sans connaître $f$ une borne inférieure :
 \begin{equation}
 s \;\ge\; \Delta .
@@ -459,7 +451,7 @@ rencontre une couche d'air qui se tasse. À droite : profil mensuel (2021-2026).
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}
-\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.6cm}, width=0.5\linewidth, height=5.2cm]
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.6cm}, width=0.49\linewidth, height=5.2cm]
 \nextgroupplot[xlabel={Jour de la semaine}, ylabel={Composante hebdomadaire $S^{(168)}$}, xmin=0, xmax=168,
   xtick={12,36,...,156}, xticklabels={lun,mar,mer,jeu,ven,sam,dim}, extra x ticks={24,48,...,144},
   extra x tick labels={}, extra x tick style={grid=major, tick style={draw=none}}]
@@ -540,8 +532,7 @@ moins de NO frais, c'est moins d'ozone détruit. Le second confinement, plus sou
 ($-3$\,\%).
 
 \begin{cle}
-\textbf{À retenir.} Le trafic explique \textbf{au moins 57\,\%} du NO$_2$ mesuré au bord de la Promenade. Réduire ou
-déplacer les flux agit fortement sur le NO$_2$, peu sur les particules fines, et peut faire monter l'ozone.
+\textbf{À retenir.} La baisse de 57\,\% ne donnerait une borne pour la contribution du trafic que si les autres sources restaient constantes. Les observations du confinement ne permettent pas de vérifier cette hypothèse.
 \end{cle}
 
 \begin{figure}[htbp]
@@ -565,12 +556,10 @@ déplacer les flux agit fortement sur le NO$_2$, peu sur les particules fines, e
 
 \subsection{Prévision des flux et de la pollution jusqu'en 2030}
 
-Le modèle SARIMAX estime une pente de $-9{,}7$\,\% par an, une mémoire d'un mois sur l'autre $\phi = 0{,}59$ et une
-saisonnalité annuelle $\Phi = 0{,}30$. En validation, sur les 21 mois mesurés de 2025-2026, son erreur absolue
-moyenne est de \textbf{1,0~µg/m$^3$}, contre 2,4~µg/m$^3$ pour la prévision « même mois l'an dernier », avec un biais de
-$-0{,}36$~µg/m$^3$. Prolongée, la série donne une moyenne annuelle de $16{,}3$~µg/m$^3$ en 2027 et de
-\textbf{11,9~µg/m$^3$ en 2030}, avec un intervalle à 95\,\% de $9{,}1$ à $15{,}3$~µg/m$^3$ (figure~\ref{fig:prevision}).
-La part des jours au-dessus du seuil journalier de l'OMS est déjà passée de 93\,\% en 2019 à 3\,\% en 2026.
+Le modèle SARIMAX estime une pente annuelle de $-9{,}4$\,\%, avec $\phi=0{,}48$ et $\Phi=0{,}06$. Les deux ajustements atteignent la convergence en 75 et 82 itérations. La limite initiale de 50 itérations ne suffisait pas dans l'environnement de vérification. La projection de 2030 est donc révisée de 11,9 à \textbf{12,3~µg/m$^3$}.
+
+Sur les 21 mois de test disponibles en 2025 et 2026, l'erreur absolue moyenne est de 1,06~µg/m$^3$, avec un biais de $-0{,}36$~µg/m$^3$. Seuls 16 de ces mois ont une mesure un an plus tôt. Sur ces mêmes 16 mois, l'erreur du modèle vaut \textbf{0,93~µg/m$^3$}, contre 2,41~µg/m$^3$ pour la référence saisonnière. La moyenne prévue est de 16,5~µg/m$^3$ en 2027. En 2030, les bornes mensuelles à 95\,\% ont pour moyennes 9,7 et 15,4~µg/m$^3$ (figure~\ref{fig:prevision}). Ces deux moyennes ne constituent pas un intervalle de confiance annuel.
+La part des jours mesurés au-dessus du repère journalier de l'OMS passe de 93\,\% en 2019 à 3\,\% sur la partie disponible de 2026.
 
 Côté flux, en prolongeant la croissance observée sur l'A8, le trafic serait supérieur de 12\,\% en 2030 à celui de 2024
 (figure~\ref{fig:flux}). La pollution baisse malgré tout, mais de moins en moins vite en valeur absolue, et le dernier
@@ -648,8 +637,7 @@ est presque nul entre 3~h et 6~h, monte à partir de 8~h, culmine entre 12~h et 
 émissions de jour (7~h -- 20~h) sont 2,9 fois celles de la nuit. Le modèle attribue une large part du pic de 19~h non pas
 à un surcroît de trafic mais à la bascule de la brise et au tassement de la couche limite : l'air stagne au moment où
 la ville rentre chez elle. Selon le modèle, la Promenade elle-même produit \textbf{40\,\%} du NO$_2$ mesuré à son bord ; le
-fond, qui contient le trafic du reste de la ville, fait le reste. Ce chiffre est compatible avec la borne du confinement
-($\ge 57$\,\% pour le trafic total). La figure~\ref{fig:coupe} montre le panache : à 14~h, la brise le pousse dans la ville
+fond, qui contient le trafic du reste de la ville, fait le reste. Cette estimation ne mesure que la contribution locale. La figure~\ref{fig:coupe} montre le panache : à 14~h, la brise le pousse dans la ville
 sur un kilomètre ; à 19~h, l'air calme le garde concentré autour de la route.
 
 \begin{figure}[htbp]
@@ -736,8 +724,8 @@ retirer un seul véhicule, le simple déplacement des livraisons réduit l'expos
 \textbf{29\,\%} dans les horaires actuels, de \textbf{37\,\%} avec des horaires élargis à 5~h -- 22~h et de 39\,\% avec des
 livraisons de nuit. Pour la rue intérieure, le gain est de \textbf{12\,\%}, quel que soit le créneau autorisé, car l'optimum
 est en milieu de journée. Le résultat est robuste : avec $K_0 = 15$ ou $60$~m$^2$/s et un temps de vie de 1 à 4~heures,
-le gain sur la Promenade reste entre 33 et 38\,\% ; il est proportionnel à la part $\varphi$ des livraisons (25\,\% pour
-$\varphi = 0{,}2$, 50\,\% pour $\varphi = 0{,}4$).
+le gain sur la Promenade reste entre 33 et 38\,\% ; il varie selon la part $\varphi$ des livraisons (24,4\,\% pour
+$\varphi = 0{,}2$, 48,6\,\% pour $\varphi = 0{,}4$).
 
 \begin{table}[htbp]
 \centering\small
@@ -749,7 +737,7 @@ Créneau autorisé & Heures retenues & Exposition des riverains & NO$_2$ moyen �
 \midrule
 \multicolumn{4}{@{}l}{\emph{Promenade (mer d'un côté)}}\\
 6~h -- 20~h & 6-8~h, 12-14~h, 19~h & $-29\,\%$ & $+2\,\%$ \\
-5~h -- 22~h & 5-8~h, 19-21~h & $-37\,\%$ & $+8\,\%$ \\
+5~h -- 22~h & 5-8~h, 19-21~h & $-36{,}7\,\%$ & $+8{,}1\,\%$ \\
 24~h sur 24 & 0-6~h & $-39\,\%$ & $+6\,\%$ \\
 \midrule
 \multicolumn{4}{@{}l}{\emph{Rue intérieure (habitée des deux côtés)}}\\
@@ -790,49 +778,39 @@ après optimisation. Le calendrier optimal ne demande donc pas plus d'aires de l
 \FloatBarrier
 \subsection{Scénarios pour 2030}
 
-On combine la prévision tendancielle avec la part minimale du trafic tirée du confinement ($s \ge 0{,}57$) : une baisse
-de $x$\,\% des émissions du trafic abaisse le NO$_2$ d'au moins $0{,}57\,x$\,\%.
+Pour tester les scénarios, on fixe par hypothèse la part du trafic à $s=0{,}57$. Sous cette hypothèse de proportionnalité, une baisse de $x$\,\% des émissions routières réduit le NO$_2$ de $0{,}57\,x$\,\%. Ce calcul conditionnel ne mesure pas un effet causal.
 
 \begin{table}[htbp]
 \centering\small
-\caption{NO$_2$ moyen attendu en 2030 à la Promenade selon les leviers (borne prudente $s = 0{,}57$).}
+\caption{NO$_2$ moyen attendu en 2030 à la Promenade selon les leviers (hypothèse $s = 0{,}57$).}
 \label{tab:scen}
 \begin{tabular}{@{}lccc@{}}
 \toprule
 Scénario & \shortstack{Baisse des\\émissions} & \shortstack{NO$_2$ 2030\\(µg/m$^3$)} & \shortstack{Écart au\\repère OMS} \\
 \midrule
-Tendanciel (SARIMAX) & -- & $11{,}9$ & $+1{,}9$ \\
-Report modal (10\,\% de voitures en moins) & $7\,\%$ & $11{,}5$ & $+1{,}5$ \\
-Moitié des livraisons en électrique & $15\,\%$ & $10{,}9$ & $+0{,}9$ \\
-Les deux combinés & $21\,\%$ & $10{,}5$ & $+0{,}5$ \\
+Tendanciel (SARIMAX) & -- & $12{,}3$ & $+2{,}3$ \\
+Report modal (10\,\% de voitures en moins) & $7\,\%$ & $11{,}8$ & $+1{,}8$ \\
+Moitié des livraisons en électrique & $15\,\%$ & $11{,}2$ & $+1{,}2$ \\
+Les deux combinés & $21\,\%$ & $10{,}8$ & $+0{,}8$ \\
 \bottomrule
 \end{tabular}
 
 \smallskip
-{\footnotesize En plus, à volume égal, les livraisons aux heures optimales réduisent l'exposition des riverains de
+{\footnotesize Scénario horaire distinct, à volume égal. Réduction simulée de l'exposition locale de
 37\,\% (Promenade) ou de 12\,\% (rue intérieure).}
 \end{table}
 
 \begin{cle}
-\textbf{À retenir.} En 2030, la tendance seule amène le NO$_2$ de la Promenade à $11{,}9$~µg/m$^3$, deux fois sous la
-nouvelle limite européenne. Atteindre le repère de l'OMS demande de cumuler les leviers : moins de voitures, des
-livraisons propres, et des livraisons aux bonnes heures, qui réduisent l'exposition réelle des habitants bien plus que la
-moyenne mesurée au bord de la route.
+\textbf{À retenir.} La tendance prolongée donne 12,3~µg/m$^3$ en 2030. Les deux mesures combinées donnent 10,8~µg/m$^3$ dans ce scénario. Le report horaire poursuit un objectif différent. Pour le créneau de 5~h à 22~h, l'exposition locale simulée côté habitations baisse alors que le NO$_2$ moyen simulé au capteur augmente.
 \end{cle}
 
 %=============================================================
 \FloatBarrier
 \section{Conclusion et limites}
 
-\textbf{Conclusion.} Les données ouvertes permettent de répondre de façon chiffrée à la question posée. Les flux de
-transport impriment leur rythme au NO$_2$ niçois : cycle journalier dominant, creux du dimanche, effondrement pendant le
-confinement. Le trafic explique au moins 57\,\% du NO$_2$ en bord d'axe. La pollution baisse de 10\,\% par an à météo égale
-alors que les flux augmentent, grâce au progrès technique, et devrait atteindre 12~µg/m$^3$ en 2030. Pour aller plus loin
-sans pénaliser l'activité, le levier le plus économique est \emph{temporel} : en combinant une EDP de transport et un programme
-linéaire, on montre qu'organiser les livraisons selon la brise et la hauteur de la couche d'air réduit l'exposition des
-riverains de 12 à 37\,\% selon la configuration, sans un véhicule de moins. La recommandation opérationnelle est double :
-élargir les plages de livraison sur les axes littoraux, où la brise de terre évacue la pollution vers la mer, et privilégier
-le milieu de journée dans les rues intérieures.
+\textbf{Conclusion.} Les deux pics quotidiens de NO$_2$, le creux du dimanche et la baisse pendant le confinement indiquent une association entre mobilité et pollution. À météo comparable, le modèle estime une diminution annuelle de 10\,\%. La projection de 12,3~µg/m$^3$ en 2030 suppose la poursuite de cette tendance.
+
+La simulation met en évidence un arbitrage. Sur la Promenade, le créneau de 5~h à 22~h diminue l'exposition locale côté habitations de 36,7\,\% mais augmente le NO$_2$ moyen au capteur de 8,1\,\%. Dans la rue intérieure, les deux indicateurs baissent. Une expérimentation devrait comparer les concentrations en façade et au bord de la chaussée, à météo comparable, et mesurer le bruit ainsi que les volumes livrés.
 
 \textbf{Limites.} Elles sont réelles et doivent être dites franchement.
 \begin{itemize}
@@ -859,4 +837,27 @@ Ces limites dessinent les suites naturelles : des comptages de trafic horaires d
 modèle de rue canyon en deux dimensions, et une optimisation multi-objectif qui ajoute le bruit et le coût du travail de nuit
 à l'exposition.
 
+\clearpage
+\section*{Annexe. Vérifier la simulation et préparer un essai à Nice}
+\textit{Protocole proposé à partir de l'étude de 2026. Aucune intervention sur les horaires de livraison n'a été réalisée dans le cadre de ce calcul.}
+\subsection*{Reconstruire la référence}
+Le calcul de référence répartit les livraisons entre 6~h et 20~h au prorata des émissions estimées. Il fixe leur part à 30\,\% des émissions routières locales de NO$_x$. Avant de comparer deux solutions, vérifier trois contraintes : la somme des livraisons reste constante, chaque heure reçoit au plus 15\,\% du volume et le pic horaire total ne dépasse pas le pic de référence.
+\subsection*{Contrôler le sens des écarts}
+Le fichier \texttt{results.json} exprime les gains par $g=1-I_{\rm scénario}/I_{\rm référence}$. Pour lire une variation relative signée en pourcentage, calculer $-100g$. Les valeurs des deux colonnes n'ont pas le même dénominateur.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Plage autorisée & Exposition locale côté habitations & NO$_2$ au capteur\\
+\midrule
+6~h -- 20~h & $-29{,}0\,\%$ & $+1{,}7\,\%$ \\
+5~h -- 22~h & $-36{,}7\,\%$ & $+8{,}1\,\%$ \\
+24~h sur 24 & $-39{,}4\,\%$ & $+6{,}2\,\%$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+La première colonne moyenne sur 24 heures la contribution des émissions routières locales dans la zone habitée. Elle ne pondère pas les positions par la population. La seconde mesure la concentration moyenne simulée au capteur et inclut le fond urbain. Une variation de la première ne décrit donc pas la dose inhalée par une personne.
+\subsection*{Évaluer la sensibilité}
+Pour le créneau de 5~h à 22~h, l'exposition locale baisse de 24,4\,\% si l'on attribue 20\,\% des émissions aux livraisons et de 48,6\,\% si on leur en attribue 40\,\%. Mesurer cette part sur le terrain permettrait de réduire l'incertitude sur le gain attendu.
+\subsection*{Tester avant de généraliser}
+Compter les véhicules de livraison par heure et mesurer simultanément le NO$_2$ en façade et au bord de la chaussée. Comparer les jours d'essai à des jours témoins de même type, avec des conditions de vent proches. Suivre aussi les nuisances sonores et les volumes effectivement livrés. Une baisse côté habitations doit être examinée avec les éventuels transferts d'exposition vers d'autres lieux et horaires.
 \end{document}

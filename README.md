@@ -11,21 +11,15 @@ Séries temporelles · EDP d'advection-diffusion · problème inverse · optimis
 
 <sub>Les trous de la courbe sont des interruptions de la station de mesure, laissées telles quelles.</sub>
 
-📄 [Rapport PDF (15 pages)](rapport/rapport.pdf) · 🎬 Vidéo de vulgarisation : [français (3 min 28)](video/flux_nice_video_fr.mp4) · [anglais (3 min 14)](video/flux_nice_video_en.mp4) · 🇬🇧 [Version anglaise de ce projet](https://github.com/Ashraf-Parasha/nice-traffic-pollution)
+📄 [Rapport PDF (16 pages)](rapport/rapport.pdf) · 🎬 Vidéo de vulgarisation : [français (3 min 28)](video/flux_nice_video_fr.mp4) · [anglais (3 min 14)](video/flux_nice_video_en.mp4) · 🇬🇧 [Version anglaise de ce projet](https://github.com/Ashraf-Parasha/nice-traffic-pollution)
 
-## Problématique
+## Du stage à l’étude sur données ouvertes
 
-Problématique de mon stage à l'IMREDD (Nice, mai à août 2025), reprise ici sur données ouvertes. Le trafic de l'A8 augmente,
-les livraisons en ville aussi, et la Promenade des Anglais longe la mer avec une brise qui change de sens
-dans la journée. **Peut-on mesurer la part du trafic dans la pollution, prévoir son évolution, et réduire
-l'exposition des riverains sans retirer de véhicules ?**
+Le stage de 2025 à l’IMREDD portait sur les flux de transport. En 2026, j’ai repris la question avec des données ouvertes pour étudier un levier concret. À volume de livraisons constant, comment le choix des horaires modifie-t-il l’exposition le long de la Promenade des Anglais ?
 
-## Réponse en une ligne
+## Résultat principal
 
-Le NO₂ de la Promenade a été **divisé par deux depuis 2019** (37,1 → 18,3 µg/m³), environ −10 % par an à
-météo égale, malgré un trafic en hausse. Le confinement de 2020 montre que le trafic pèse **au moins 57 %**
-du NO₂ en bord d'axe. Et simplement **déplacer les livraisons vers les heures où l'air se disperse le mieux**
-réduit l'exposition des riverains de **37 %** sur la Promenade, sans retirer un seul véhicule.
+Dans la simulation, répartir les livraisons entre **5 h et 22 h** réduit de **36,7 %** l’exposition aux émissions locales côté habitations. Sur la même période, la concentration moyenne de NO₂ au capteur routier **augmente de 8,1 %**. Ces deux indicateurs décrivent des endroits et des sources différents. Un essai sur le terrain devrait mesurer les deux avant de recommander un changement d’horaires.
 
 ## Données et sources (gratuites, sans inscription)
 
@@ -36,7 +30,7 @@ réduit l'exposition des riverains de **37 %** sur la Promenade, sans retirer un
 - **Trafic** : TMJA du réseau routier national 2022-2024 (ministère des Transports), via le miroir `Pat0beur/Dataset`.
 - **Activités et routes** : [Overture Maps](https://overturemaps.org) (licence ouverte).
 
-Aucun comptage horaire du trafic niçois n'étant publié en accès libre, le trafic est lu à travers le NO₂.
+La série ne contient pas de comptage horaire local sur la Promenade. Le NO₂ sert d’indicateur indirect de la circulation. Il dépend aussi de la météo et des émissions par véhicule.
 
 ## Méthode
 
@@ -54,13 +48,17 @@ Aucun comptage horaire du trafic niçois n'étant publié en accès libre, le tr
 
 | Indicateur | Valeur |
 |---|---|
-| NO₂ annuel, station Promenade des Anglais | 37,1 µg/m³ (2019) → **18,3 µg/m³** (2026) |
-| Tendance à météo constante | **−10,1 % par an** (IC 95 % : −8,9 à −11,2 %) |
-| Trafic de l'A8 au droit de Nice (TMJA 2024) | 83 427 véhicules/jour, +1,9 % sur un an |
-| Effet du 1er confinement de 2020 | NO₂ −57 %, PM2,5 non significatif, ozone +16 % |
-| Part du trafic dans le NO₂ en bord d'axe | au moins 57 % |
-| Prévision SARIMAX 2030 | 11,9 µg/m³ (IC 95 % : 9,1 à 15,3) ; MAE 1,0 contre 2,4 pour la prévision naïve |
-| Livraisons aux heures optimales (même volume) | exposition **−37 %** (Promenade), −12 % (rue intérieure) |
+| NO₂ moyen à la station Promenade | 37,1 µg/m³ en 2019 et **18,3 µg/m³** sur la partie disponible de 2026, jusqu’au 22 novembre |
+| Tendance après correction météo | **−10,1 % par an** (intervalle à 95 % de −11,2 à −8,9 %) |
+| Trafic sur l’A8 au droit de Nice en 2024 | 83 427 véhicules par jour, en hausse de 1,9 % sur un an |
+| Premier confinement de 2020 | Baisse de 57 % du NO₂, variation non significative des PM₂,₅ et hausse de 16 % de l’ozone |
+| Part du trafic dans le NO₂ en bord d’axe | Hypothèse de 57 % pour les scénarios. Plusieurs activités ont ralenti en même temps pendant le confinement. |
+| Projection SARIMAX pour 2030 | **12,3 µg/m³** si la tendance se poursuit, ou 10,8 µg/m³ dans le scénario combiné |
+| Livraisons de 5 h à 22 h sur la Promenade | **−36,7 %** d’exposition locale côté habitations et **+8,1 %** de NO₂ au capteur |
+
+### Vérification de la prévision
+
+Les deux ajustements SARIMAX ont convergé en 75 et 82 itérations. Le script s’arrête si la convergence échoue. Sur les 21 mois de test disponibles en 2025 et 2026, l’erreur absolue moyenne est de 1,06 µg/m³. Seuls 16 de ces mois disposent d’une observation un an plus tôt. Sur ces **16 mois communs**, l’erreur du modèle est de **0,93 µg/m³**, contre **2,41 µg/m³** pour la prévision qui reprend la valeur de l’année précédente.
 
 ![Activités et réseau routier de Nice](figures/carte_activites.png)
 
@@ -77,7 +75,8 @@ Détails dans la partie 6 du rapport.
 
 ```bash
 pip install -r requirements.txt
-python telecharger.py   # données -> donnees/ (relancer = mise à jour des jours manquants)
+# Utiliser les données fournies jusqu’au 22 novembre 2026.
+# Pour une nouvelle étude seulement, python telecharger.py actualise les données.
 python series.py        # séries temporelles -> results.json, tables/, rapport/donnees/
 python edp_optim.py     # EDP, problème inverse, optimisation (environ 1 min)
 python scenarios.py     # scénarios 2030, figures/carte_activites.pdf
@@ -104,7 +103,7 @@ python musique.py <durée en s>   # nappe sonore synthétisée en NumPy, libre d
 | `scenarios.py` | Scénarios 2030 et carte des activités |
 | `donnees/` | Données préparées (pollution, météo, trafic, lieux et routes) |
 | `video/` | Vidéo de vulgarisation bilingue, sa scène et sa musique |
-| `rapport/` | Rapport de 15 pages et sa source LaTeX |
+| `rapport/` | Rapport de 16 pages et sa source LaTeX |
 
 ---
 
