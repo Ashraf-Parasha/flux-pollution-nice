@@ -5,7 +5,7 @@
 
 \RequirePackage[utf8]{inputenc}
 \RequirePackage[T1]{fontenc}
-\RequirePackage[french]{babel}
+\IfFileExists{french.ldf}{\RequirePackage[french]{babel}}{\RequirePackage[provide=*,french]{babel}}
 \RequirePackage{lmodern,microtype}
 \RequirePackage[a4paper,margin=2.2cm,top=2.2cm,bottom=2.4cm]{geometry}
 \RequirePackage{amsmath,amssymb,booktabs,array,enumitem,xcolor,graphicx}

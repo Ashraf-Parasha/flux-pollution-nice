@@ -1,0 +1,115 @@
+WEBVTT
+
+1
+00:00:00.050 --> 00:00:04.920
+How can Nice optimise transport flows
+to improve air quality?
+
+2
+00:00:05.050 --> 00:00:09.920
+On the Promenade des Anglais, the road
+runs between the sea and people’s homes.
+
+3
+00:00:10.050 --> 00:00:14.920
+Depending on the hour, wind can carry
+pollutants out to sea or inland.
+
+4
+00:00:15.050 --> 00:00:19.920
+From May to August 2025, I studied
+travel in Nice at IMREDD.
+
+5
+00:00:20.050 --> 00:00:24.920
+I mapped journeys and the locations
+of local businesses.
+
+6
+00:00:25.050 --> 00:00:29.920
+I used time series to forecast
+changes in traffic.
+
+7
+00:00:30.050 --> 00:00:34.920
+I modelled how traffic relates to
+pollution and infrastructure needs.
+
+8
+00:00:35.050 --> 00:00:39.920
+After my internship, I studied how people
+commute across 51 municipalities.
+
+9
+00:00:40.050 --> 00:00:44.920
+Almost 56% of employed residents use
+a car, truck or van to get to work.
+
+10
+00:00:45.050 --> 00:00:49.920
+In Nice itself, that share falls to 44%.
+
+11
+00:00:50.050 --> 00:00:54.920
+In the other 50 municipalities together,
+it reaches 73%.
+
+12
+00:00:55.050 --> 00:00:59.920
+In Nice, a roadside monitor measures
+nitrogen dioxide, or NO₂.
+
+13
+00:01:00.050 --> 00:01:04.920
+Here are its hourly averages
+from Monday to Friday.
+
+14
+00:01:05.050 --> 00:01:09.920
+At 5 am, the average concentration
+is 8.7 micrograms per cubic metre.
+
+15
+00:01:10.050 --> 00:01:14.920
+At 7 pm it reaches 37.8. I use a model
+to test the effect of scheduling.
+
+16
+00:01:15.050 --> 00:01:19.920
+I use a model tracer to represent
+emissions from a passing vehicle.
+
+17
+00:01:20.050 --> 00:01:24.920
+Wind carries and spreads the tracer.
+I track how much reaches nearby homes.
+
+18
+00:01:25.050 --> 00:01:29.920
+I simulate 100 identical deliveries.
+Only their timing changes.
+
+19
+00:01:30.050 --> 00:01:34.920
+At first I schedule ten deliveries
+per hour from 8 am to 6 pm.
+
+20
+00:01:35.050 --> 00:01:39.920
+Using 2024 winds, the model reschedules
+30 deliveries by up to two hours.
+
+21
+00:01:40.050 --> 00:01:44.920
+I keep this schedule fixed and test it
+against the winds recorded in 2025.
+
+22
+00:01:45.050 --> 00:01:49.920
+On the residential side, the simulated
+dispersion indicator falls by 14.1%.
+
+23
+00:01:50.050 --> 00:01:54.920
+A field test would tell us how much
+air quality actually changes.

@@ -1,0 +1,115 @@
+WEBVTT
+
+1
+00:00:00.050 --> 00:00:04.920
+Comment optimiser les flux de transport
+à Nice pour améliorer la qualité de l’air ?
+
+2
+00:00:05.050 --> 00:00:09.920
+Sur la Promenade des Anglais, la route
+longe la mer et les habitations.
+
+3
+00:00:10.050 --> 00:00:14.920
+Selon l’heure, le vent peut emporter
+les polluants vers la mer ou la ville.
+
+4
+00:00:15.050 --> 00:00:19.920
+De mai à août 2025, j’ai étudié
+les déplacements à Nice à l’IMREDD.
+
+5
+00:00:20.050 --> 00:00:24.920
+J’ai cartographié les déplacements
+et localisé les établissements.
+
+6
+00:00:25.050 --> 00:00:29.920
+J’ai utilisé des séries temporelles
+pour prévoir les variations du trafic.
+
+7
+00:00:30.050 --> 00:00:34.920
+J’ai modélisé les liens entre trafic,
+pollution et besoins en infrastructures.
+
+8
+00:00:35.050 --> 00:00:39.920
+Après le stage, j’ai étudié les trajets
+domicile-travail dans 51 communes.
+
+9
+00:00:40.050 --> 00:00:44.920
+Près de 56 % des actifs en emploi prennent
+une voiture, un camion ou une fourgonnette.
+
+10
+00:00:45.050 --> 00:00:49.920
+À Nice, cette part tombe à 44 %.
+
+11
+00:00:50.050 --> 00:00:54.920
+Dans les 50 autres communes réunies,
+elle atteint 73 %.
+
+12
+00:00:55.050 --> 00:00:59.920
+À Nice, un capteur en bord de route
+mesure le dioxyde d’azote, ou NO₂.
+
+13
+00:01:00.050 --> 00:01:04.920
+Voici ses moyennes heure par heure,
+du lundi au vendredi.
+
+14
+00:01:05.050 --> 00:01:09.920
+À 5 h, la concentration moyenne atteint
+8,7 microgrammes par mètre cube.
+
+15
+00:01:10.050 --> 00:01:14.920
+À 19 h, elle atteint 37,8. Pour tester
+le rôle des horaires, je passe au modèle.
+
+16
+00:01:15.050 --> 00:01:19.920
+Je représente la pollution d’un véhicule
+par un traceur fictif.
+
+17
+00:01:20.050 --> 00:01:24.920
+Le vent l’entraîne et le traceur se diffuse.
+Je calcule sa présence près des logements.
+
+18
+00:01:25.050 --> 00:01:29.920
+Je simule 100 livraisons identiques.
+Seule leur heure de passage change.
+
+19
+00:01:30.050 --> 00:01:34.920
+Au départ, je répartis les livraisons
+à raison de dix par heure, de 8 h à 18 h.
+
+20
+00:01:35.050 --> 00:01:39.920
+Avec les vents de 2024, le modèle décale
+30 livraisons de deux heures au plus.
+
+21
+00:01:40.050 --> 00:01:44.920
+Je garde ces horaires et je les teste
+avec les vents de 2025.
+
+22
+00:01:45.050 --> 00:01:49.920
+Côté habitations, l’indice simulé
+de dispersion baisse de 14,1 %.
+
+23
+00:01:50.050 --> 00:01:54.920
+Il reste à mesurer l’effet réel sur l’air
+avec un essai sur le terrain.

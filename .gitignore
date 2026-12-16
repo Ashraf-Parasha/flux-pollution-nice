@@ -6,3 +6,9 @@ rapport/*.log
 rapport/*.out
 video/media*/
 video/musique.wav
+*.aux
+*.out
+brut/
+preview/
+film-fr/
+film-en/

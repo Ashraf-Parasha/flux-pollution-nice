@@ -1,0 +1,15 @@
+{
+  "mf0.csv.gz": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_06_previous-2020-2024.csv.gz",
+  "mf1.csv.gz": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_06_latest-2025-2026.csv.gz",
+  "bus.zip": "https://chouette.enroute.mobi/api/v1/datas/OpendataRLA/gtfs.zip",
+  "traffic.csv": "https://static.data.gouv.fr/resources/trafic-moyen-journalier-annuel-sur-le-reseau-routier-national/20250818-100154/tmja-rrnc-2024.csv",
+  "air35.json": "https://api.atmosud.org/observations/stations/mesures?polluant_id=03&station_id=FR24035&date_debut=2025-01-01&date_fin=2026-01-01&temporalite=horaire&metadata=false&only_validate_values=true&format=json",
+  "air36.json": "https://api.atmosud.org/observations/stations/mesures?polluant_id=03&station_id=FR24036&date_debut=2025-01-01&date_fin=2026-01-01&temporalite=horaire&metadata=false&only_validate_values=true&format=json",
+  "air30.json": "https://api.atmosud.org/observations/stations/mesures?polluant_id=03&station_id=FR24030&date_debut=2025-01-01&date_fin=2026-01-01&temporalite=horaire&metadata=false&only_validate_values=true&format=json",
+  "test1": "https://geo.api.gouv.fr/epcis/200030195/communes?format=geojson&geometry=contour",
+  "dossier_complet.zip": "https://www.insee.fr/fr/statistiques/fichier/5359146/dossier_complet_31_12_2025.zip",
+  "stations.json": "https://api.atmosud.org/observations/stations/mesures?polluant_id=03&station_id=FR24035,FR24036,FR24030&date_debut=2024-01-01&date_fin=2024-01-01&temporalite=journali%C3%A8re&metadata=true&format=json",
+  "air35_24.json": "https://api.atmosud.org/observations/stations/mesures?polluant_id=03&station_id=FR24035&date_debut=2024-01-01&date_fin=2025-01-01&temporalite=horaire&metadata=false&only_validate_values=true&format=json",
+  "air30_24.json": "https://api.atmosud.org/observations/stations/mesures?polluant_id=03&station_id=FR24030&date_debut=2024-01-01&date_fin=2025-01-01&temporalite=horaire&metadata=false&only_validate_values=true&format=json",
+  "air36_24.json": "https://api.atmosud.org/observations/stations/mesures?polluant_id=03&station_id=FR24036&date_debut=2024-01-01&date_fin=2025-01-01&temporalite=horaire&metadata=false&only_validate_values=true&format=json"
+}

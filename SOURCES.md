@@ -1,0 +1,14 @@
+# Sources et périmètre
+
+Projet personnel de Bilal Ashraf dans le prolongement du stage IMREDD 2025. Les valeurs 2024–2025 sont des millésimes d’observation. La simulation a été construite après le stage. Les jeux publics restent soumis à leurs conditions de réutilisation et d’attribution.
+
+* Insee, [base du dossier complet](https://www.insee.fr/fr/statistiques/5359146), édition [31 décembre 2025](https://www.insee.fr/fr/statistiques/fichier/5359146/dossier_complet_31_12_2025.zip), fichier dossier_complet.csv, données RP 2022 et hébergements au 1er janvier 2025. L’extrait communal retient les 51 codes du périmètre administratif. P22_ACTOCC15P désigne les actifs en emploi de 15 ans et plus, suffixe ILT2P pour ceux travaillant hors commune. Les six champs suivants décrivent le mode habituel. Les données pondérées ne sont pas des nombres de véhicules.
+* [API Découpage administratif](https://geo.api.gouv.fr/epcis/200030195/communes?format=geojson&geometry=contour), EPCI 200030195. Contours et tracés dans reseau.json simplifiés, Lambert-93, coordonnées en km arrondies à 50 m. Les îlots de très petite taille ne permettent pas une lecture parcellaire.
+* [Lignes d’Azur](https://www.data.gouv.fr/api/1/datasets/685181f3733800e180c475fa/), GTFS, dates de couverture du 16 décembre 2026 au 25 janvier 2027. Les tracés de tous les services renseignés (types 0 et 3) sont découpés au territoire. Ils ne décrivent ni la fréquentation ni les fréquences.
+* [Réseau national concédé, TMJA 2024](https://www.data.gouv.fr/api/1/datasets/598892dcc751df3eae8bd6ec/), sections de l’A8 dont le point moyen des extrémités se trouve dans la métropole. Les cinq comptages ne sont pas additionnables.
+* [Météo-France](https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires/), station 06088001 (Nice) et années UTC 2024 et 2025. FF en m/s, DD en degrés d’origine, RR1 en mm, T en °C, U en %. Les codes de contrôle conservés sont 0 et 1. Les plateformes actualisent les millésimes.
+* [AtmoSud](https://api.atmosud.org/), horaires validés du polluant 03, NO₂ en µg/m³, trois stations. NO2_35 Promenade des Anglais, NO2_36 Arson, NO2_30 Aéroport. Les colonnes vides sont des valeurs manquantes. Les liens complets figurent dans urls.json. Les coordonnées sont reprises des métadonnées des stations.
+
+## Récupération facultative
+
+Les extraits data/ suffisent pour recalculer tous les résultats. Pour reconstruire les extraits, installer shapely 2.2.0 et pyproj 3.8.0, puis télécharger les ressources désignées dans urls.json dans un dossier brut/. Le fichier local.csv est le sous-ensemble des lignes du fichier national pour le département 06, avec son en-tête et le séparateur point-virgule. Les fichiers sources sont susceptibles de révision. La commande python extraire.py brut reconstruit les extraits. Utiliser une copie de travail pour conserver le millésime original.

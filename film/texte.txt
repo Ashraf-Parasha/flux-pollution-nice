@@ -1,0 +1,46 @@
+Comment optimiser les flux de transport|à Nice pour améliorer la qualité de l’air ?
+How can Nice optimise transport flows|to improve air quality?
+Sur la Promenade des Anglais, la route|longe la mer et les habitations.
+On the Promenade des Anglais, the road|runs between the sea and people’s homes.
+Selon l’heure, le vent peut emporter|les polluants vers la mer ou la ville.
+Depending on the hour, wind can carry|pollutants out to sea or inland.
+De mai à août 2025, j’ai étudié|les déplacements à Nice à l’IMREDD.
+From May to August 2025, I studied|travel in Nice at IMREDD.
+J’ai cartographié les déplacements|et localisé les établissements.
+I mapped journeys and the locations|of local businesses.
+J’ai utilisé des séries temporelles|pour prévoir les variations du trafic.
+I used time series to forecast|changes in traffic.
+J’ai modélisé les liens entre trafic,|pollution et besoins en infrastructures.
+I modelled how traffic relates to|pollution and infrastructure needs.
+Après le stage, j’ai étudié les trajets|domicile-travail dans 51 communes.
+After my internship, I studied how people|commute across 51 municipalities.
+Près de 56 % des actifs en emploi prennent|une voiture, un camion ou une fourgonnette.
+Almost 56% of employed residents use|a car, truck or van to get to work.
+À Nice, cette part tombe à 44 %.
+In Nice itself, that share falls to 44%.
+Dans les 50 autres communes réunies,|elle atteint 73 %.
+In the other 50 municipalities together,|it reaches 73%.
+À Nice, un capteur en bord de route|mesure le dioxyde d’azote, ou NO₂.
+In Nice, a roadside monitor measures|nitrogen dioxide, or NO₂.
+Voici ses moyennes heure par heure,|du lundi au vendredi.
+Here are its hourly averages|from Monday to Friday.
+À 5 h, la concentration moyenne atteint|8,7 microgrammes par mètre cube.
+At 5 am, the average concentration|is 8.7 micrograms per cubic metre.
+À 19 h, elle atteint 37,8. Pour tester|le rôle des horaires, je passe au modèle.
+At 7 pm it reaches 37.8. I use a model|to test the effect of scheduling.
+Je représente la pollution d’un véhicule|par un traceur fictif.
+I use a model tracer to represent|emissions from a passing vehicle.
+Le vent l’entraîne et le traceur se diffuse.|Je calcule sa présence près des logements.
+Wind carries and spreads the tracer.|I track how much reaches nearby homes.
+Je simule 100 livraisons identiques.|Seule leur heure de passage change.
+I simulate 100 identical deliveries.|Only their timing changes.
+Au départ, je répartis les livraisons|à raison de dix par heure, de 8 h à 18 h.
+At first I schedule ten deliveries|per hour from 8 am to 6 pm.
+Avec les vents de 2024, le modèle décale|30 livraisons de deux heures au plus.
+Using 2024 winds, the model reschedules|30 deliveries by up to two hours.
+Je garde ces horaires et je les teste|avec les vents de 2025.
+I keep this schedule fixed and test it|against the winds recorded in 2025.
+Côté habitations, l’indice simulé|de dispersion baisse de 14,1 %.
+On the residential side, the simulated|dispersion indicator falls by 14.1%.
+Il reste à mesurer l’effet réel sur l’air|avec un essai sur le terrain.
+A field test would tell us how much|air quality actually changes.
